@@ -1,7 +1,6 @@
 # Corgi
 
-Corgi is an _unbundled_ Emacs configuration primarily aimed at Clojure
-developers. It is inspired by Spacemacs, but has a fraction of the footprint.
+Corgi is an _unbundled_ Emacs configuration, meaning it's really a set of packages that you use to put together your own config. It is inspired by Spacemacs, but has a fraction of the footprint.
 
 With Corgi you take back control of your Emacs config. You decide which Corgi
 packages you want to load, the rest of the config is up to you, and Corgi itself
